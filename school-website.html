@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qias Khan Bhayo High School</title>
+<style>
+:root{--bg:#f5faf5;--card:#fff;--ink:#16301d;--muted:#506655;--g:#1b7a3d;--g2:#0f5a2b;--soft:#e2f2e6;--line:#cfe3d4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a12;--card:#16261b;--ink:#e6f3e9;--muted:#9bb5a1;--g:#3fb868;--g2:#2c9a52;--soft:#1d3324;--line:#28402f}}
+:root[data-theme="dark"]{--bg:#0e1a12;--card:#16261b;--ink:#e6f3e9;--muted:#9bb5a1;--g:#3fb868;--g2:#2c9a52;--soft:#1d3324;--line:#28402f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--g2);color:#fff;z-index:5}
+nav{display:flex;gap:4px;overflow-x:auto;padding:8px 12px;align-items:center}
+nav b{white-space:nowrap;margin-right:8px;font-size:15px}
+nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:8px;font-size:14px;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.18)}
+.hero{background:linear-gradient(135deg,var(--g2),var(--g));color:#fff;padding:44px 20px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:clamp(26px,6vw,40px)}
+.hero p{margin:0 auto 18px;max-width:560px;opacity:.95}
+.btn{display:inline-block;background:#fff;color:var(--g2);padding:10px 18px;border-radius:10px;font-weight:600;text-decoration:none;margin:4px}
+section{max-width:900px;margin:0 auto;padding:30px 16px}
+h2{margin:0 0 14px;color:var(--g);font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h3{margin:0 0 4px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;padding:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit;font-weight:600;cursor:pointer}
+.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.panel{display:none}.panel.on{display:grid}
+.notice{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.notice:last-child{border:0}
+.date{background:var(--soft);color:var(--g);border-radius:10px;padding:6px 10px;font-weight:700;font-size:13px;text-align:center;min-width:56px;height:fit-content}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px;text-align:center;font-size:14px}th{background:var(--soft);color:var(--g)}
+input,select{padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;width:100%;margin:4px 0}
+.go{background:var(--g);color:#fff;border:0;padding:10px 16px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;margin-top:6px}
+#res{margin-top:10px;color:var(--muted)}
+footer{background:var(--g2);color:#fff;text-align:center;padding:20px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<header><nav>
+<b>🏫 QKB High School</b>
+<a href="#home">Home</a><a href="#notices">Notices</a><a href="#portal">Portal</a><a href="#timetable">Timetable</a><a href="#results">Results</a><a href="#contact">Contact</a>
+</nav></header>
+
+<div class="hero" id="home">
+<h1>Qias Khan Bhayo High School</h1>
+<p>A government school where students learn, teachers lead, and the community grows together.</p>
+<a class="btn" href="#portal">Student &amp; Teacher Portal</a><a class="btn" href="#notices">Latest Notices</a>
+</div>
+
+<section id="notices">
+<h2>Notice Board</h2>
+<div class="card">
+<div class="notice"><div class="date">10<br>DEC</div><div><b>Annual exams begin</b><br><span style="color:var(--muted);font-size:14px">Roll number slips will be given by class teachers.</span></div></div>
+<div class="notice"><div class="date">15<br>DEC</div><div><b>Parent–teacher meeting</b><br><span style="color:var(--muted);font-size:14px">All parents are requested to attend at 10 AM.</span></div></div>
+<div class="notice"><div class="date">20<br>DEC</div><div><b>Winter vacation starts</b><br><span style="color:var(--muted);font-size:14px">School reopens after the holidays.</span></div></div>
+</div>
+</section>
+
+<section id="portal">
+<h2>Student &amp; Teacher Portal</h2>
+<div class="tabs"><button class="on" data-t="s">Students</button><button data-t="t">Teachers</button></div>
+<div class="grid panel on" id="s">
+<div class="card"><h3>📚 Syllabus &amp; Books</h3><p>Class-wise syllabus and textbooks.</p></div>
+<div class="card"><h3>📝 Homework</h3><p>Daily assignments from teachers.</p></div>
+<div class="card"><h3>🗓️ Timetable</h3><p>Weekly class schedule.</p></div>
+<div class="card"><h3>📊 Results</h3><p>Check marks and grades.</p></div>
+<div class="card"><h3>✅ Attendance</h3><p>See your attendance record.</p></div>
+<div class="card"><h3>📥 Past Papers</h3><p>Practice for exams.</p></div>
+</div>
+<div class="grid panel" id="t">
+<div class="card"><h3>✅ Mark Attendance</h3><p>Daily class attendance.</p></div>
+<div class="card"><h3>✏️ Enter Marks</h3><p>Upload test and exam marks.</p></div>
+<div class="card"><h3>📖 Lesson Plans</h3><p>Plan and share lessons.</p></div>
+<div class="card"><h3>📤 Post Homework</h3><p>Assign work to classes.</p></div>
+<div class="card"><h3>📢 Send Notices</h3><p>Announce to students and parents.</p></div>
+<div class="card"><h3>🗂️ Student Records</h3><p>Class lists and reports.</p></div>
+</div>
+</section>
+
+<section id="timetable">
+<h2>Weekly Timetable</h2>
+<div class="tw"><table>
+<tr><th>Period</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th></tr>
+<tr><td>1</td><td>English</td><td>Maths</td><td>Urdu</td><td>Science</td><td>Maths</td></tr>
+<tr><td>2</td><td>Maths</td><td>English</td><td>Science</td><td>Urdu</td><td>English</td></tr>
+<tr><td>3</td><td>Science</td><td>Urdu</td><td>Maths</td><td>English</td><td>Islamiat</td></tr>
+<tr><td>4</td><td>Computer</td><td>Social Studies</td><td>English</td><td>Maths</td><td>Science</td></tr>
+</table></div>
+</section>
+
+<section id="results">
+<h2>Check Result</h2>
+<div class="card">
+<label>Class<select id="cl"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<label>Roll number<input id="rn" inputmode="numeric" placeholder="e.g. 101"></label>
+<button class="go" id="chk">Check result</button>
+<div id="res">Demo only. Connect real data later.</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="grid">
+<div class="card"><h3>📍 Address</h3><p>Qias Khan Bhayo, add your full address here.</p></div>
+<div class="card"><h3>📞 Phone</h3><p>Add school phone number.</p></div>
+<div class="card"><h3>🕗 Timings</h3><p>Mon–Fri, 8:00 AM – 2:00 PM</p></div>
+</div>
+</section>
+
+<footer>© 2026 Qias Khan Bhayo High School · Government of Pakistan</footer>
+
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});
+document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');document.getElementById(b.dataset.t).classList.add('on')}});
+document.getElementById('chk').onclick=function(){
+var r=document.getElementById('rn').value.trim(),c=document.getElementById('cl').value;
+document.getElementById('res').textContent=r?('Class '+c+', Roll '+r+': Demo result, Pass, 78%.'):'Please enter a roll number.'};
+</script>
+</body>
+</html>
